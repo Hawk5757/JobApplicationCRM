@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JobApplicationCRM.AppHost", "_orchestration\JobApplicationCRM.AppHost\JobApplicationCRM.AppHost.csproj", "{F37E2DD5-F7EF-4EE1-B892-6038DB7A117D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JobApplicationCRM.ServiceDefaults", "_orchestration\JobApplicationCRM.ServiceDefaults\JobApplicationCRM.ServiceDefaults.csproj", "{84E17427-743E-4C13-A6C7-118CA433D7C4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JobApplicationCRM.Api", "src\JobApplicationCRM.Api\JobApplicationCRM.Api.csproj", "{D9C8E151-F732-40A8-889F-C48268B0CD0A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F37E2DD5-F7EF-4EE1-B892-6038DB7A117D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F37E2DD5-F7EF-4EE1-B892-6038DB7A117D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F37E2DD5-F7EF-4EE1-B892-6038DB7A117D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F37E2DD5-F7EF-4EE1-B892-6038DB7A117D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{84E17427-743E-4C13-A6C7-118CA433D7C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{84E17427-743E-4C13-A6C7-118CA433D7C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{84E17427-743E-4C13-A6C7-118CA433D7C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{84E17427-743E-4C13-A6C7-118CA433D7C4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D9C8E151-F732-40A8-889F-C48268B0CD0A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9C8E151-F732-40A8-889F-C48268B0CD0A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9C8E151-F732-40A8-889F-C48268B0CD0A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9C8E151-F732-40A8-889F-C48268B0CD0A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,71 @@
+#############################################################################
+## .NET Core / ASP.NET Core
+#############################################################################
+# Ignore build artifacts (compiled code)
+bin/
+obj/
+
+# Ignore executable files and debug symbols
+*.exe
+*.dll
+*.pdb
+
+# Ignore local user-specific settings and cache
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+#############################################################################
+## JetBrains Rider / IntelliJ IDEA
+#############################################################################
+# Ignore IDE-specific project settings, tasks, and history
+.idea/
+*.sln.iml
+.shelf/
+workspace.xml
+
+#############################################################################
+## .NET Aspire
+#############################################################################
+# Ignore temporary orchestration files generated during run
+.aspire/
+
+# Ignore local configuration overrides and user secrets (CRITICAL for security)
+appsettings.Local.json
+secrets.json
+
+#############################################################################
+## Visual Studio
+#############################################################################
+# Ignore VS-specific metadata and temporary folders
+.vs/
+*.userprefs
+
+#############################################################################
+## Docker / Containers
+#############################################################################
+# Ignore container logs and local environment overrides
+.dockerignore
+*.log
+
+#############################################################################
+## Frontend (Vue.js / Vite / Node.js)
+#############################################################################
+# Ignore dependencies (re-downloaded via npm install)
+node_modules/
+
+# Ignore production build output
+dist/
+dist-ssr/
+
+# Ignore local environment variables
+*.local
+.vscode/
+
+#############################################################################
+## Operating System Specific
+#############################################################################
+# Ignore OS-generated thumbnail and metadata files
+.DS_Store
+Thumbs.db
